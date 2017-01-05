@@ -31,6 +31,12 @@ SaaS 응용 호환성/고도화를 위해 다양한 SaaS의 호환성/고도화 
 
 ###[ 소프트웨어 ](https://github.com/K-OverCloud/OverCloud-Portal/wiki/Outcomes: SW)
 
+###[ 기술문서 ](https://github.com/K-OverCloud/OverCloud-Portal/wiki/Outcomes: Technical Documents)
+
+###[ 데모시연 ](https://github.com/k-OverCloud/OverCloud-Portal/wiki/Outcomes: Demonstration)
+
+###[ 기타실적 ](https://github.com/k-OverCloud/OverCloud-Portal/wiki/Outcomes: Etc)
+
 이에 대한 자세한 내용 및 질문이나 피드백은 언제나 환영합니다. 아래의 메일 주소를 통해 소중한 의견 부탁드립니다. 감사합니다.
 
 문의 : overcloud@smartx.kr
