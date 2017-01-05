@@ -30,15 +30,17 @@ SaaS 응용 호환성/고도화를 위해 다양한 SaaS의 호환성/고도화 
 저희는 1차년도에서 다음과 같은 소프트웨어, 기술문서, 데모, 기타 실적과 같은 다양한 산출물들을 만들어냈습니다.
 
 ###[ 소프트웨어 ](https://github.com/K-OverCloud/OverCloud-Portal/wiki/Outcomes: SW)
+저희는 OverCloud 과제를 진행하면서 필요한 소프트웨어들을 개발하였습니다. 각 소프트웨어들은 해당 링크를 통해 확인하실 수 있으며, 항시 오픈되어 있으므로, 소스코드에 대한 질문이나 피드백은 언제나 환영합니다.
 
 ###[ 기술문서 ](https://github.com/K-OverCloud/OverCloud-Portal/wiki/Outcomes: Technical Documents)
+저희는 소프트웨어를 개발하면서 다루고 연구했던 기술적인 부분들을 기술문서로 정리하였습니다. 
 
 ###[ 데모시연 ](https://github.com/k-OverCloud/OverCloud-Portal/wiki/Outcomes: Demonstration)
+실제 개발된 소프트웨어들을 적용하여 데모 시연 동영상을 제작하였습니다.
 
 ###[ 기타실적 ](https://github.com/k-OverCloud/OverCloud-Portal/wiki/Outcomes: Etc)
+이외에 특허 논문과 같은 실적들을 리스트화해서 얼만큼 결과과 나왔는지 대략적으로 파악할 수 있도록 정리하였습니다.
 
-
-
-이외에 자세한 내용 및 질문이나 피드백은 언제나 환영합니다. 아래의 메일 주소를 통해 소중한 의견 부탁드립니다. 감사합니다.
+위에 정리된 실적에 대한 자세한 내용 및 질문이나 피드백은 언제나 환영합니다. 아래의 메일 주소를 통해 소중한 의견 부탁드립니다. 감사합니다.
 
 문의 : overcloud@smartx.kr
