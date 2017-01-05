@@ -2,7 +2,7 @@
 # OverCloud
 ![Alt Text](https://raw.githubusercontent.com/K-OverCloud/Portal/master/main.jpg)
 
-OverCloud는 이종 다수 클라우드 간의 자동화된 SaaS 호환성 기술 개발을 위하여 위의 그림과 같은 SaaS OverCloud의 관련 기술에 대한 연구/개발을 진행합니다.
+OverCloud 과제는 이종 다수 클라우드 간의 자동화된 SaaS 호환성 기술 개발을 위하여 위의 그림과 같은 SaaS OverCloud의 관련 기술에 대한 연구/개발을 진행합니다.
 
 
 # SaaS OverCloud
@@ -27,7 +27,7 @@ SaaS 응용 호환성/고도화를 위해 다양한 SaaS의 호환성/고도화 
 
 # 연차 결과물
 
-저희는 1차년도에서 다음과 같은 SW, 기술문서, 데모, 기타 실적과 같은 다양한 산출물들을 만들어냈습니다.
+저희는 1차년도에서 다음과 같은 소프트웨어, 기술문서, 데모, 기타 실적과 같은 다양한 산출물들을 만들어냈습니다.
 
 ###[ 소프트웨어 ](https://github.com/K-OverCloud/OverCloud-Portal/wiki/Outcomes: SW)
 
@@ -37,6 +37,8 @@ SaaS 응용 호환성/고도화를 위해 다양한 SaaS의 호환성/고도화 
 
 ###[ 기타실적 ](https://github.com/k-OverCloud/OverCloud-Portal/wiki/Outcomes: Etc)
 
-이에 대한 자세한 내용 및 질문이나 피드백은 언제나 환영합니다. 아래의 메일 주소를 통해 소중한 의견 부탁드립니다. 감사합니다.
+
+
+이외에 자세한 내용 및 질문이나 피드백은 언제나 환영합니다. 아래의 메일 주소를 통해 소중한 의견 부탁드립니다. 감사합니다.
 
 문의 : overcloud@smartx.kr
