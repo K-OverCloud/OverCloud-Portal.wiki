@@ -4,19 +4,20 @@ SaaS OverCloud 결과물에 대한 데모 영상들을 정리한 곳입니다.
 
 ##2016
 ###GIST#1
+
 1. OverCloud: Running Web-App-DB 3-tier SaaS Application over SaaS OverCloud
-![Alt Text](https://raw.githubusercontent.com/K-OverCloud/Portal/master/OverCloud_Demo_3tier_v05.mp4_20170106_150253.553.jpg)
+![Alt Text]()
 https://youtu.be/Of0p5JXB0a4
 
- SaaS OverCloud is overlay-based cloud concept for SaaS compatibility over hybrid and multi-site clouds. 
- This video deals with the topic which is 3-tier basic SaaS Application over SaaS OverCloud for OverCloud Orchestration. For it, we think of 3 process. To begin with, Dynamic Connection between OverCloud resources (Logical Clusters) and Services by Service Description. After we drew Workflow-based task graph using OpenStack Mistral, then deploy OverCloud Deployment (Logical Clusters, Tower, DataLake). We made 3-tier SaaS (Web, App, DB) over OverCloud based already made Service Description (Web = Wordpress, App = Nginx, DB = MySQL). Web, App, DB were container-based function (especially docker), did chain deployment using Docker compose.
+SaaS OverCloud is overlay-based cloud concept for SaaS compatibility over hybrid and multi-site clouds. 
+This video deals with the topic which is 3-tier basic SaaS Application over SaaS OverCloud for OverCloud Orchestration. For it, we think of 3 process. To begin with, Dynamic Connection between OverCloud resources (Logical Clusters) and Services by Service Description. After we drew Workflow-based task graph using OpenStack Mistral, then deploy OverCloud Deployment (Logical Clusters, Tower, DataLake). We made 3-tier SaaS (Web, App, DB) over OverCloud based already made Service Description (Web = Wordpress, App = Nginx, DB = MySQL). Web, App, DB were container-based function (especially docker), did chain deployment using Docker compose.
 
 2. OverCloud: Agent-based Resource Visibility (MultiView Framework)
-![Alt Text](https://raw.githubusercontent.com/K-OverCloud/Portal/master/OverCloud_MultiView-v03R1.mp4_20170106_150312.176.jpg)
+![Alt Text](https://raw.githubusercontent.com/K-OverCloud/Portal/master/SaaS_DTN_KISTI_20161128_final_v4.mp4_20170106_150329.696.jpg)
 https://youtu.be/Y_wh-ysPzQw
 
- SaaS OverCloud is overlay-based cloud concept for SaaS compatibility over hybrid and multi-site clouds. We suppose two Cloud to Open Playground for OverCloud, One is UnderCloud that is Collection of physical ICT resources consists of Hyper convergence boxes, the other is OverCloud, overlay-based cloud with consists of tower, logical clusters and DataLake.
- For Agent-based (p+v) Resource Visibility over OverCloud, deploy Intel Snap plugin to targeted boxes. One is pResource (UnderCloud ICT Resource, especially Baremetal), the other is vResource (Logical Clusters). Then Measurement & Collection using Snap plugin, those are iostat, df, meminfo, CPU, psutil (physical), libvirt (virtual). After deploying snap plugin, Sort data in InfluxDB, and Data visualization using Grafana.
+SaaS OverCloud is overlay-based cloud concept for SaaS compatibility over hybrid and multi-site clouds. We suppose two Cloud to Open Playground for OverCloud, One is UnderCloud that is Collection of physical ICT resources consists of Hyper convergence boxes, the other is OverCloud, overlay-based cloud with consists of tower, logical clusters and DataLake.
+For Agent-based (p+v) Resource Visibility over OverCloud, deploy Intel Snap plugin to targeted boxes. One is pResource (UnderCloud ICT Resource, especially Baremetal), the other is vResource (Logical Clusters). Then Measurement & Collection using Snap plugin, those are iostat, df, meminfo, CPU, psutil (physical), libvirt (virtual). After deploying snap plugin, Sort data in InfluxDB, and Data visualization using Grafana.
 
 NetCS Lab. (Networked Computing Systems Laboratory),
 School of Electrical Engineering and Computer Science
