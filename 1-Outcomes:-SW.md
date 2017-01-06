@@ -1,1 +1,52 @@
---
+#공개 소프트웨어
+##2016
+###GIST#1
+* [기본적인 SaaS 응용에 대한 자동화된 OverCloud 실행환경 소프트웨어](https://github.com/K-OverCloud/OverCloud-Provisioning)
+* [단일 하이브리드 클라우드 인프라/플랫폼 상의 SaaS 응용들의 동작 호환성 검증을 위한 Agent 기반 Resource Visibility 기능 소프트웨어](https://github.com/K-OverCloud/OverCloud-MultiView)
+
+###GIST#2
+* [멀티사이트 인프라에서 쉽고 빠른 마이그레이션 기능 지원 소프트웨어](https://github.com/K-OverCloud/Composable-VM-Migration)
+
+###KISTI
+* [단일 하이브리드 클라우드 인프라/플랫폼 상의 Web-App-DB 3-tier 대응 SaaS 응용에 대한 SaaS OverCloud 호환성 기능 소프트웨어](https://github.com/K-OverCloud/Composable-UnderCloud-DTN)
+
+###이노그리드
+* [검증 프로세스 소프트웨어](https://github.com/K-OverCloud/SaaS-Compatibility-Verification)
+
+
+#소프트웨어 등록
+
+##2016
+###GIST#1
+* 컨테이너 기반 기능들의 성능 모니터링(Perform ance Monitoring of Container based functions)
+ * 등록번호: C-2016-025071
+ * 저작자명: 광주과학기술원
+ * 저작권자명: 광주과학기술원
+ * 등록일: 2016. 10. 25. 
+* 자바 기반 인텔 스탭 카프카 메시지 중계 연결체(Java-base d Intel Snap Kafka message relay-linker)
+ * 등록번호: C-2016-025072
+ * 저작자명: 광주과학기술원
+ * 저작권자명: 한국과학기술정보연구원
+ * 등록일: 2016. 10. 25.
+
+###KISTI
+* Restful interface for Network Service Interface(NSI)
+ * 등록번호: C-2016-025935
+ * 저작자명: 한국과학기술정보연구원
+ * 저작권자명: 한국과학기술정보연구원
+ * 등록일: 2016. 11. 04.
+* Topology&Resource Management Web portal
+ * 등록번호: C-2016-025936
+ * 저작자명: 한국과학기술정보연구원
+ * 저작권자명: 한국과학기술정보연구원
+ * 등록일: 2016. 11. 04.
+
+
+###이노그리드
+* 클라우드를 통해 생성되는 3-Tier 소프트웨어의 가용성 검증 도구
+ * 등록번호: C-2016-027351
+ * 저작자명: 이노그리드
+ * 저작권자명: 이노그리드
+ * 등록일: 2016. 11. 09.
+
+
