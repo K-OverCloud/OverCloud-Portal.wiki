@@ -20,7 +20,7 @@
 * [멀티 사이트 클라우드 환경을 위한 초고속 데이터 교환 기능 소프트웨어, (2017)](https://github.com/K-OverCloud/Third-party-transfer-KISTI)
 
 ###이노그리드
-* [검증 프로세스 소프트웨어](https://github.com/K-OverCloud/SaaS-Compatibility-Verification)
+* [3-tier SaaS 응용을 위한 검증 프로세스 소프트웨어, (2016)](https://github.com/K-OverCloud/SaaS-Compatibility-Verification)
 
 
 #소프트웨어 등록
