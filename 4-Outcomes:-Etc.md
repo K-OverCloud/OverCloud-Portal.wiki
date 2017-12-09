@@ -79,15 +79,6 @@
 
 
 
- 
- * 김요한, 김성환, 임혁, "Linux Container 라이브 마이그레이션 성능 평가," 한국통신학회 하계종합학술발표회, 제주 ICC, 2016.6.22-24.
- * Namgon Lucas Kim and JongWon Kim, "BigData Benchmarking for Efficient Shared Cluster Operation leveraging Apache Mesos/Spark," in Proc. KCC (Korea Computer Congress) 2016, Jeju, Korea
- * 데이터 집중형(Data-Intensive Science) 과학을 위한 ScienceDMZ 기반 빅데이터 전송 연구(A Study to Data-Intensive Science data transfer over ScienceDMZ) 문정훈, KCC, 제주. 2016.6.29.
- * 배정주, 김철원, 김종원, 효율적인 IoT-Cloud 서비스 실증을 위한 응용 성능 모니터링을 활용한 지속적인 통합, 한국정보과학회 게재예정
- * 강문중, 한정수, 김철원, 김종원, “OpenStack Heat와 Docker Compose를 활용한 데이터센터 3-tier 형태 서비스들의 실험적 합성”, 대한전자공학회 학술심포지움, 2016.12.20.
- * 송지원, 김종원, “Apache Spark Streaming을 활용한 Fast Data 기반 IoT-Cloud 서비스용 데이터 검증”, 대한전자공학회 학술심포지움, 2016.12.20.
-
-
 # Slides Release History
 ## 0.0.1 (Jan. 2017)
 * Release Note
