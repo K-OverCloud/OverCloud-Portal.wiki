@@ -25,18 +25,19 @@
 
 #소프트웨어 등록
 
-##2016
 ###GIST#1
-* 컨테이너 기반 기능들의 성능 모니터링(Perform ance Monitoring of Container based functions)
+* 컨테이너 기반 기능들의 성능 모니터링(Perform ance Monitoring of Container based functions), 2016
  * 등록번호: C-2016-025071
  * 저작자명: 광주과학기술원
  * 저작권자명: 광주과학기술원
  * 등록일: 2016. 10. 25. 
-* 자바 기반 인텔 스탭 카프카 메시지 중계 연결체(Java-base d Intel Snap Kafka message relay-linker)
+
+* 자바 기반 인텔 스탭 카프카 메시지 중계 연결체(Java-base d Intel Snap Kafka message relay-linker), 2016
  * 등록번호: C-2016-025072
  * 저작자명: 광주과학기술원
  * 저작권자명: 한국과학기술정보연구원
  * 등록일: 2016. 10. 25.
+
 
 ###KISTI
 * Restful interface for Network Service Interface(NSI)
