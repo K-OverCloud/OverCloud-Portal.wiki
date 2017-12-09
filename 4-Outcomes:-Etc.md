@@ -60,13 +60,26 @@
 
 
 
-
-Jeongju Bae, Chorwon Kim and JongWon Kim, "Automated Deployment of SmartX IoT-Cloud Services based on Continuous Integration", in Proc. ICTC (International Conference On ICT Convergence) 2016, Jeju, Korea, Oct. 2016 
- * Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han and JongWon Kim, "Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud", in Proc. of 12th EAI International Conference on Heterogeneous Networking for Quality, Reliability, Security and Robustness (Qshine 2016), Seoul, South Korea, July. 2016
- * Sunghwan Kim, Yohan Kim, and Hyuk Lim, "Cyber-function virtualization for mobile cyber-physical systems," ACM International Conference on Mobile Systems, Applications, and Services (MobiSys) 2016 - Poster session, Singapore, June 26-30, 2016.
-
 * 국내 컨퍼런스
- * 장한이, 김성환, 김요한, 임혁, "OpenStack을 이용한 가상 머신 라이브 마이그레이션 성능 평가," 한국통신학회 하계종합학술발표회, 제주 ICC, 2016.6.22-24. 
+ * 김철원, 김종원,“SmartX IoT-Cloud 서비스를 구성하는 컨테이너 기능들의 자동화된 코드검증과 벤치마킹”, 한국통신학회 동계 종합학술발표회, Jan 2017.
+ * 김남곤, 김종원, “베어메탈 노드 설치를 통한 워크로드별 재구성이 가능한 HPC 클러스터의 시험 구축”, 한국통신학회 동계 종합학술발표회, Jan 2017.
+ * 배정주, 김철원, 김종원,“효율적인 IoT-Cloud 서비스 실증을 위한 응용 성능 모니터링을 활용한 지속적인 통합“, 정보과학회 컴퓨팅의 실제 논문지, Vol 23, No 2, Feb 2017.
+ * 김철원, 김승룡, 김종원, “지속적인 통합을 지원하기 위한 컨테이너 기반 기능들의 단위 테스트 검증,” 한국통신학회 하계종합학술발표회(KICS), June 2017.
+ * 권진철, 송지원, 김종원 “FastData 분석을 포함한 IoT-Cloud 서비스들을 위한 Apache Kafka와 Spark Streaming의 실시간 연동,” 한국통신학회 하계종합학술발표회(KICS), June 2017.
+ * 강문중, 한정수, 김종원 “복잡한 Web-App-DB 3티어 서비스들을 위한 컨테이너 기반 서비스 기능 체이닝,” 한국통신학회 하계종합학술발표회, June 2017.
+ * 한정수, 김종원, “IoT-Cloud 서비스 실증을 지원하는 Open Playground Platform을 위한 기초적인 인프라 슬라이싱의 설계 및 검증,” 한국통신학회 추계종합학술발표회(KICS), Nov. 2017.
+ * 김철원, 김주성, 권진철, 한정수, 김종원, “SmartX Playground 인프라의 멀티-사이트들을 위한 3가지 유형 박스들의 자동화된 설정 및 운용,” 한국통신학회 추계종합학술발표회(KICS), Nov. 2017.
+ * 김승룡, 강문중, 김종원, “컨테이너 기반 IoT-Cloud 서비스를 위한 워크플로우를 활용한 자동화된 서비스 합성,” 한국통신학회 추계종합학술발표회(KICS), Nov. 2017. 
+ * “하이브리드 클라우드 환경에서 운영 비용을 고려한 가상머신 배치 기술” , 한국통신학회 하계종합학술발표회(KICS), 제주 라마다 프라자 호텔, 2017.06.21-23
+ * "OpenStack 기반 멀티사이트 클라우드 환경에서의 가상 머신 마이그레이션 시스템," 한국통신학회 동계종합학술발표회, 하이원리조트, 2017.1.18-20
+ * "타일드 디스플레이의 화면 동기화 성능 평가," 한국통신학회 동계계종합학술발표회, 하이원리조트, 2017.1.18-20
+ * 문정훈, ”초소속 데이터 전송을 위한 ScienceDMZ기반 DTN 최적화 기술 연구”, 통신망 운용관리 학술대회, 전남대, 2017.6.2-3. 
+ * 홍원택,석우진 , ”Emulab을 활용한 Swift 서비스 테스트베드 구축”, 통신정보 합동학술대회,부산, 2017.4.26-28. 
+ * 석우진,홍원택,곽재승,문정훈, “엑사바이트 과학빅데이터 전송을 위한 DTN기반 데이터 축적전송 방안”, 한국통신학회 논문지, vol.42 No. 10, 2017.10.31.
+
+
+
+ 
  * 김요한, 김성환, 임혁, "Linux Container 라이브 마이그레이션 성능 평가," 한국통신학회 하계종합학술발표회, 제주 ICC, 2016.6.22-24.
  * Namgon Lucas Kim and JongWon Kim, "BigData Benchmarking for Efficient Shared Cluster Operation leveraging Apache Mesos/Spark," in Proc. KCC (Korea Computer Congress) 2016, Jeju, Korea
  * 데이터 집중형(Data-Intensive Science) 과학을 위한 ScienceDMZ 기반 빅데이터 전송 연구(A Study to Data-Intensive Science data transfer over ScienceDMZ) 문정훈, KCC, 제주. 2016.6.29.
