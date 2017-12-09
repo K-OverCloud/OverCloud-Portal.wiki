@@ -19,7 +19,7 @@ School of Electrical Engineering and Computer Science
 Gwangju Institute of Science and Technology (GIST), Republic of Korea
 
 
-###GIST#2
+### GIST#2
 OverCloud: Composable Virtual Machine Migration
 ![Alt Text](https://raw.githubusercontent.com/K-OverCloud/Portal/master/images/OverCloud_2016_Demo_GIST#2_v2.mp4_20170106_150238.026.jpg)
 https://youtu.be/F7QzNlaL6Bw
@@ -38,7 +38,7 @@ Wireless Networking and Security (WiSe) Lab
 http://wits.gist.ac.kr
 
 
-###KISTI
+### KISTI
 OverCloud: High Speed Data Transfer on Hybrid/Multi-site Cloud Environment
 ![Alt Text](https://raw.githubusercontent.com/K-OverCloud/Portal/master/images/SaaS_DTN_KISTI_20161128_final_v4.mp4_20170106_150329.696.jpg)
 https://youtu.be/Gun4071vmOY1. OverCloud: Running Web-App-DB 3-tier SaaS Application over SaaS OverCloud
@@ -55,9 +55,9 @@ This video deals with the topic which is 3-tier basic SaaS Application over SaaS
 Korea Institute of Science and Technology Information (KISTI) Supercomputing Center
 Dept. of Advanced KREONET Application Support
 
-##2017
+## 2017
 
-###GIST#1
+### GIST#1
 
 1. OverCloud: IoT-Cloud SaaS Compatibility with Multi-layer Visibility over Dynamic OverCloud
 
@@ -65,13 +65,13 @@ https://youtu.be/xw6VTXnAGfw
 
 
 
-###GIST#2
+### GIST#2
 
 2. OverCloud: Cloud to Cloud Migration of Multiple Virtual Machines 
 
 https://youtu.be/M3vmtshpTp8
 
-###KISTI
+### KISTI
 
 3 OverCloud: Data Transfer Node (DTN), is optimized for TCP transfer
 
