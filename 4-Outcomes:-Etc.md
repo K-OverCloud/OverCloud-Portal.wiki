@@ -44,13 +44,24 @@
 데이터 패킷 우회 전송 방법 및 시스템 | 석우진, 문정훈, 홍원택 | 2017. 11. 03 | 10-2017-0150315
 
 ## 논문
- 
-* SCI급 저널
- * Taejin Ha, Seunghyun Yoon, Aris Cahyadi Risdianto, JongWon Kim, and Hyuk Lim, "Suspicious flow forwarding for multiple intrusion detection systems on software-defined networks," IEEE Network, special issue on "Network forensics and surveillance for emerging networks", vol. 30, no. 6, pp. 12-17, November 2016. (IF 2.899)
- * ByungRae Cha, Sun Park, JongWon Kim, “Availability analysis and case study of mobile-OTP generation using skip sampling of voice”,  Cluster Comput, Published online: 22 October 2016
+
 
 * 국제 컨퍼런스
- * Jeongju Bae, Chorwon Kim and JongWon Kim, "Automated Deployment of SmartX IoT-Cloud Services based on Continuous Integration", in Proc. ICTC (International Conference On ICT Convergence) 2016, Jeju, Korea, Oct. 2016 
+ * Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han, and JongWon Kim, “Physical-virtual topological visualization of OF@TEIN SDN-enabled multi-site cloud,” in Proc. International Conference on Information Networking (ICOIN 2017), Da Nang, Vietnam, Jan. 2017.
+ * Jungsu Han and JongWon Kim, “Design of SaaS OverCloud for 3-tier SaaS Compatibility over Cloud-based Multiple Boxes”, in Proc. International Conference on Future Internet Technologies (CFI 2017), Fukuoka, Japan, June. 2017.
+ * Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han, Moonjoong Kang, and JongWon Kim, "SmartX MultiView visibility framework leveraging open-source software for SDN-Cloud playground," in Proc. Open-Source Software Networking (OSSN) Workshop as part of 3rd IEEE Conference on Network Softwarization and Workshops (NetSoft 2017), Bologna, Italy, July 2017.
+ * Namgon Lucas Kim and JongWon Kim, “Prototyping Workload-based Resource Coordination for Cloud-leveraged HPC/BigData Cluster Sharing,” in Proc. Asia-Pacific Advanced Network Research Workshop (APANRW 2017), China, August 2017.
+ * Moonjoong Kang and JongWon Kim, “Comparison of Service Description and Composition for Complex 3-Tier Cloud-based Services,” in Proc. Asia-Pacific Advanced Network Research Workshop (APANRW 2017), China, August 2017.
+ * Seungryong Kim, Chorwon Kim, and JongWon Kim, “Reliable Smart Energy IoT-Cloud Service Operation with Container Orchestration,” in Proc. The 19th Asia-Pacific Network Operations and Management Symposium (APNOMS 2017), Seoul, Korea, Sep. 2017
+ * "Quality-of-service aware resource allocation for virtual machines," International Conference on Information Networking (ICOIN 2017), Da Nang, Vietnam, January 11-13, 2017.
+ * "Automated cloud migration based on network traffic dependencies," IEEE International Workshop on Open-Source Software Networking (OSSN), Bologna, Italy, July 3, 2017.
+ * Ramneek, Patrick Hosein, Woojin Seok, Jai-Seung Kwak, and Alexandr Ni, “Emerging Network Technologies and Network Neutrality Conformance” in Proc. APNOMS(Asia-Pacific Network Operations and Management Symposium) 2017, Seoul, Korea, Sep. 2017
+ * Chorwon Kim, Seungryong Kim, and JongWon Kim, “Understanding Automated Continuous Integration for Containerized Smart Energy IoT-Cloud Service,” in Proc. CUTE2017, 2017.12.18 (Accepted)
+
+
+
+
+Jeongju Bae, Chorwon Kim and JongWon Kim, "Automated Deployment of SmartX IoT-Cloud Services based on Continuous Integration", in Proc. ICTC (International Conference On ICT Convergence) 2016, Jeju, Korea, Oct. 2016 
  * Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han and JongWon Kim, "Inter-Correlation of Resource-/Flow-level Visibility for APM over OF@TEIN SDN-enabled Multi-site Cloud", in Proc. of 12th EAI International Conference on Heterogeneous Networking for Quality, Reliability, Security and Robustness (Qshine 2016), Seoul, South Korea, July. 2016
  * Sunghwan Kim, Yohan Kim, and Hyuk Lim, "Cyber-function virtualization for mobile cyber-physical systems," ACM International Conference on Mobile Systems, Applications, and Services (MobiSys) 2016 - Poster session, Singapore, June 26-30, 2016.
 
