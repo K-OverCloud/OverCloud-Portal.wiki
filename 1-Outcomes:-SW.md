@@ -21,7 +21,7 @@
 
 ###이노그리드
 * [3-tier SaaS 응용을 위한 검증 프로세스 소프트웨어, (2016)](https://github.com/K-OverCloud/SaaS-Compatibility-Verification)
-* [IoT-Cloud SaaS 응용을 위한 검증 프로세스 소프트웨어, (2017)](https://github.com/K-OverCloud/SaaS-Compatibility-Verficiation)
+* [IoT-Cloud SaaS 응용을 위한 검증 프로세스 소프트웨어, (2017)](https://github.com/K-OverCloud/SaaS-Compatibility-Verification)
 
 #소프트웨어 등록
 
