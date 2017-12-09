@@ -1,9 +1,9 @@
-#기타 실적
+# 기타 실적
 이 페이지는 OverCloud의 기타 실적 사항들에 대해 정리하고 있습니다.
 
-#2016년 (1차년도)
+# 2016년 (1차년도)
 
-##특허
+## 특허
 
 발명 명칭 | 발명자 성명 | 출원일자 | 출원번호
 --------|-----------|--------|--------
@@ -11,7 +11,7 @@
 클라우드 서비스 제공장치 및 클라우드 서비스 제공방법 | 김종원, 한정수 | 2016. 05. 19. | 10-2016-0061561
 소프트웨어 기반 침입 탐지를 위한 트래픽 전달 네트워크 시스템 | 임혁, 하태진, 김종원 | 2016. 08. 05. | 10-2016-0100197
 
-##논문
+## 논문
 
 * SCI급 저널
  * Taejin Ha, Seunghyun Yoon, Aris Cahyadi Risdianto, JongWon Kim, and Hyuk Lim, "Suspicious flow forwarding for multiple intrusion detection systems on software-defined networks," IEEE Network, special issue on "Network forensics and surveillance for emerging networks", vol. 30, no. 6, pp. 12-17, November 2016. (IF 2.899)
@@ -31,7 +31,7 @@
  * 강문중, 한정수, 김철원, 김종원, “OpenStack Heat와 Docker Compose를 활용한 데이터센터 3-tier 형태 서비스들의 실험적 합성”, 대한전자공학회 학술심포지움, 2016.12.20.
  * 송지원, 김종원, “Apache Spark Streaming을 활용한 Fast Data 기반 IoT-Cloud 서비스용 데이터 검증”, 대한전자공학회 학술심포지움, 2016.12.20.
 
-#Slides Release History
-##0.0.1 (Jan. 2017)
+# Slides Release History
+## 0.0.1 (Jan. 2017)
 * Release Note
   * 최초 버전 제작
