@@ -13,7 +13,7 @@
 
 ###GIST#2
 * [멀티사이트 인프라에서 쉽고 빠른 마이그레이션 기능 지원 소프트웨어, (2016)](https://github.com/K-OverCloud/Composable-VM-Migration)
-* [종속성 분석을 통한 멀티사이트 인프라 기반 마이그레이션 기능 지원 소프트웨어, (2017)(https://github.com/K-OverCloud/Cloud-to-Cloud-Migration)
+* [종속성 분석을 통한 멀티사이트 인프라 기반 마이그레이션 기능 지원 소프트웨어, (2017)](https://github.com/K-OverCloud/Cloud-to-Cloud-Migration)
 
 ###KISTI
 * [단일 하이브리드 클라우드 인프라/플랫폼 상의 Web-App-DB 3-tier 대응 SaaS 응용에 대한 SaaS OverCloud 호환성 기능 소프트웨어](https://github.com/K-OverCloud/Composable-UnderCloud-DTN)
