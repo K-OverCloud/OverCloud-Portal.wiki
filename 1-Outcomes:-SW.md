@@ -5,10 +5,9 @@
 [Portal 메인으로](https://github.com/K-OverCloud/OverCloud-Portal/wiki)
 
 #공개 소프트웨어
-##2016
 
 ###GIST#1
-* [기본적인 SaaS 응용에 대한 자동화된 OverCloud 실행환경 소프트웨어](https://github.com/K-OverCloud/OverCloud-Provisioning)
+* [기본적인 SaaS 응용에 대한 자동화된 OverCloud 실행환경 소프트웨어, (2016)](https://github.com/K-OverCloud/OverCloud-Provisioning)
 * [단일 하이브리드 클라우드 인프라/플랫폼 상의 SaaS 응용들의 동작 호환성 검증을 위한 Agent 기반 Resource Visibility 기능 소프트웨어](https://github.com/K-OverCloud/OverCloud-MultiView)
 
 ###GIST#2
