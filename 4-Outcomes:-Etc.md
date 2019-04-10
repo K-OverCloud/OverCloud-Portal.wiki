@@ -77,6 +77,25 @@
  * 홍원택,석우진 , ”Emulab을 활용한 Swift 서비스 테스트베드 구축”, 통신정보 합동학술대회,부산, 2017.4.26-28. 
  * 석우진,홍원택,곽재승,문정훈, “엑사바이트 과학빅데이터 전송을 위한 DTN기반 데이터 축적전송 방안”, 한국통신학회 논문지, vol.42 No. 10, 2017.10.31.
 
+# 2018년 (3차년도)
+
+## 특허
+
+발명 명칭 | 발명자 성명 | 출원일자 | 출원번호
+--------|-----------|--------|--------
+서비스 메쉬가 적용되는 클라우드 서비스 시스템 | 강문중, 김종원, 신준식 | 2018. 11. 08. | 10-2018-0136897
+클라우드 컴퓨팅 시스템에서 가상 머신 재배치 방법 | 자르갈사이흥, 나라토야, 임혁 | 2018. 07. 12. | 10-2018-0081172
+클러스터 시각화 장치 | 김종원, 남택호 | 2018.03. 13. | PCT/KR2018/002945
+Cloud Service System | 김종원, 한정수 | 2018. 12. 05 | 16/210,629
+데이터 패킷 우회 전송 방법 및 시스템 | 석우진, 문정훈, 홍원택 | 2018. 03. 16 | 10-1841080
+
+
+## 논문
+
+
+* 국제 컨퍼런스
+ * Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han, and JongWon Kim, “Physical-virtual topological visualization of OF@TEIN SDN-enabled multi-site cloud,” in Proc. International Conference on Information Networking (ICOIN 2017), Da Nang, Vietnam, Jan. 2017.
+
 
 
 # Slides Release History
