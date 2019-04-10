@@ -11,6 +11,7 @@
 * [단일 하이브리드 클라우드 인프라/플랫폼 상의 SaaS 응용들의 동작 호환성 검증을 위한 Agent 기반 Resource Visibility 기능 소프트웨어, (2016)](https://github.com/K-OverCloud/OverCloud-MultiView)
 * [일반화된 SaaS 응용에 대한 자동화된 OverCloud 실행환경 소프트웨어, (2017)v0.5](https://github.com/K-OverCloud/Dynamic-OverCloud)
 * [동적 SaaS 응용에 대한 자동화된 OverCloud 실행환경 소프트웨어, (2018)v1.0](https://github.com/K-OverCloud/Dynamic-OverCloud)
+* [동적 OverCloud 검증을 위한 SaaS 응용 소프트웨어, (2018)](https://github.com/K-OverCloud/OverCloud-Workload-Patterns)
 
 ### GIST#2
 * [멀티사이트 인프라에서 쉽고 빠른 마이그레이션 기능 지원 소프트웨어, (2016)](https://github.com/K-OverCloud/Composable-VM-Migration)
