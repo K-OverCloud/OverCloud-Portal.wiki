@@ -91,10 +91,30 @@ Cloud Service System | 김종원, 한정수 | 2018. 12. 05 | 16/210,629
 
 
 ## 논문
-
+* SCI급 저널
+ * J. Narantuya, H. Zang and H. Lim, "Service-Aware Cloud-to-Cloud Migration of Multiple Virtual Machines," in IEEE Access, vol. 6, pp. 76663-76672, 2018.
 
 * 국제 컨퍼런스
- * Muhammad Usman, Aris Cahyadi Risdianto, Jungsu Han, and JongWon Kim, “Physical-virtual topological visualization of OF@TEIN SDN-enabled multi-site cloud,” in Proc. International Conference on Information Networking (ICOIN 2017), Da Nang, Vietnam, Jan. 2017.
+ * 박선, 김종원, 차병래, "Design of marine environment monitoring system based on open source softwares," 2018 International Conference on Information Networking (ICOIN), Jan 2018
+ * Red Tide Classification using Deep Learning based on Open Source, ICFICE 2018, June, 2018 / 박선, 차병래, 정종근, 김종원
+ * Design of Connected Data Lake System based on Micro Cloud Storage, ICTC 2018, October, 2018 / 박선, 차병래, 차윤석, 모재윤, 김종원 
+ * Designing Automated Configuration of Software-Defined Storage for Multiple Storage-type Support, ICONI 2018, December, 2018 / 박선, 차병래, 김종원 
+ * Design and Prototyping of Container-enabled Cluster for High Performance Data Analytics, ICOIN, 2019 / Jincheol Kwon, Namgon Lucas Kim, Moonjoong Kang, JongWon Kim
+ * An Approach to Enhance Data Transfer Performance Utilizing a DTN in Cloud Environment / 홍원택
+
+* 국내 저널
+ * 오픈 소스 기반의 딥러닝을 이용한 적조생물 이미지 분류, 스마트미디어저널, 2018. 6 / 박선, 김종원
+ * SmartX IoT-Cloud Hub 설계 및 구현과 SDN 기반의 플로우 경로 제어, 한국정보과학회 / 윤희범, 김주성, 김승룡, 김종원
+ * 다양한 서비스 실증을 위한 동적 OverCloud 설계 및 검증, 한국정보과학회 / 한정수, 박선, 김종원
+
+* 국내 컨퍼런스
+ * 김남곤, 김종원, "Dockerized OpenHPC 클러스터의 시험 구축 및 검증", 한국통신학회 동계종합학술발표회, Jan 2018.
+ * 이승형, 권진철, 김종원, "EdgeX Open Framework 기반의 IoT-Cloud 대응 서비스의 시험적 구성", 한국통신학회 동계종합학술발표회, Jan 2018.
+ * 한정수, 김철원, 김승룡, 김종원, "다양한 SaaS 응용을 지원하는 OverCloud를 활용한 기능 단위의 연결 테스팅을 통한 IoT-Colud 서비스 검증", 한국통신학회 동계종합학술발표회, Jan 2018.
+ * 권진철, 김종원, “마이크로서비스 구조 기반의 서비스들과 연계되는 컨테이너 기반 클러스터 구성 개념“, 한국통신 학회 하계종합학술대회, Jun 2018.
+ * 지능화된 IoT-Cloud 서비스를 위한 SmartX AI 클러스터의 머신러닝 지원 기능, 학국통신학회 추계종합학술대회, 2018 / 권진철, 김종원
+ * Jargalsaikhan Narantuya, 임혁, "멀티사이트 클라우드 환경에 대한 고속 OverCloud 마이그레이션," 한국통신학회 하계종합학술발표회, 제주 신화월드, 2018.6.20-22. 
+ * 고성능 HPC 환경에 대한 과학 빅데이터의 초고속 전송을 위한 아키텍처 연구와 GridFTP기반 3자전송방식 구현, 학국통신학회 하계종합학술대회, 2018 / 문정훈 
 
 
 
