@@ -76,3 +76,17 @@ https://youtu.be/M3vmtshpTp8
 3 OverCloud: Data Transfer Node (DTN), is optimized for TCP transfer
 
 https://youtu.be/2f9Pj4_r8Uc
+
+## 2018
+
+1. OverCloud: Smart Energy Service with 3 Types of Patterns(3 Tier, IoT-Cloud and ML/BigData) Over Dynamic OverCloud - GIST#1 & 이노그리드
+
+https://youtu.be/85NKpimuk-0
+
+2. OverCloud: Cloud to Cloud Migration of 1000 VMs - GIST#2 
+
+https://youtu.be/_3hzIFpfQmY
+
+3. OverCloud: Cloud to Cloud Migration of Multiple VMs over DTN - GIST#2 & KISTI
+
+https://youtu.be/AUGruPs0Zzo
