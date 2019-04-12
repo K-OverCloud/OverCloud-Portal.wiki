@@ -65,7 +65,7 @@ https://youtu.be/xw6VTXnAGfw
 
 https://youtu.be/M3vmtshpTp8
 
-3 OverCloud: Data Transfer Node (DTN), is optimized for TCP transfer - KISTI
+3. OverCloud: Data Transfer Node (DTN), is optimized for TCP transfer - KISTI
 
 https://youtu.be/2f9Pj4_r8Uc
 
