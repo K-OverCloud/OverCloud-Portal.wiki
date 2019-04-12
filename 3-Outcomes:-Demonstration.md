@@ -57,23 +57,15 @@ Dept. of Advanced KREONET Application Support
 
 ## 2017
 
-### GIST#1
-
-1. OverCloud: IoT-Cloud SaaS Compatibility with Multi-layer Visibility over Dynamic OverCloud
+1. OverCloud: IoT-Cloud SaaS Compatibility with Multi-layer Visibility over Dynamic OverCloud - GIST#1 
 
 https://youtu.be/xw6VTXnAGfw
 
-
-
-### GIST#2
-
-2. OverCloud: Cloud to Cloud Migration of Multiple Virtual Machines 
+2. OverCloud: Cloud to Cloud Migration of Multiple Virtual Machines - GIST#2
 
 https://youtu.be/M3vmtshpTp8
 
-### KISTI
-
-3 OverCloud: Data Transfer Node (DTN), is optimized for TCP transfer
+3 OverCloud: Data Transfer Node (DTN), is optimized for TCP transfer - KISTI
 
 https://youtu.be/2f9Pj4_r8Uc
 
